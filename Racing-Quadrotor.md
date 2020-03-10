@@ -10,6 +10,8 @@ High-power motors with short propellers are selected. Typically the motor has ar
 
 The recent protocol DShot for motor ESCs offers attractive [advantages](https://docs.px4.io/master/en/peripherals/dshot.html), such as reduced latency and better noise resistant, but particular details in wiring must be paid attention to, such as [this px4 guide](https://docs.px4.io/v1.9.0/en/assembly/quick_start_pixhawk4.html)
 
+This [site](https://www.miniquadtestbench.com/motors/) provides a very good benchmark to compare the performance of different motors.
+
 *Autopilot board*
 Pixhawk's PX4-based hardware and flight stack are selected due to its popularity and supports for autonomous flight. A good comparison between different open-source autopilot can be found in [this](https://dojofordrones.com/open-source-drone/)
 
