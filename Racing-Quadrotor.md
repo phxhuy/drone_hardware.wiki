@@ -12,6 +12,13 @@ The recent protocol DShot for motor ESCs offers attractive [advantages](https://
 
 This [site](https://www.miniquadtestbench.com/motors/) provides a very good benchmark to compare the performance of different motors.
 
+Generally,the larger the prop (by either increasing diameter, or pitch or both), the more energy it takes to spin it. Therefore, larger propeller or higher pitch length (4.8 – 5.1) will increase the aircraft’s speed but also use more power. [How to choose the right propeller](https://oscarliang.com/choose-propellers-mini-quad/)
+
+A good tip from Oscar Liang's page:
+
+- 5″ props for 210mm frame, use 2300KV-2700KV motors
+- 6″ props for 250mm+ frame, use 1900KV-2300KV motors
+
 *Autopilot board*
 Pixhawk's PX4-based hardware and flight stack are selected due to its popularity and supports for autonomous flight. A good comparison between different open-source autopilot can be found in [this](https://dojofordrones.com/open-source-drone/)
 
